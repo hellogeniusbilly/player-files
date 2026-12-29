@@ -11,5 +11,5 @@ chrome.runtime.onMessage.addListener((m, from, send) => {
   const now = chrome.runtime.getManifest().version;
   if (m === 'check') { Promise.all([fetch(chrome.runtime.getURL('manifest.json'), { cache: 'no-store' }).then(r => r.json()), chrome.storage.local.get('born'), online()]).then(([j, s, v]) => send({ now, disk: j.version, born: s.born || '', net: v && bigger(v, now) && bigger(v, j.version) ? v : '' }), () => send(null)); return true; }
   if (m === 'reload') { send(1); setTimeout(() => chrome.runtime.reload(), 200); }
-  if (m === 'update' && from.tab) { chrome.storage.local.set({ tab: from.tab.id }); chrome.windows.create({ url: 'update.html', type: 'popup', width: 440, height: 430 }); send(1); }
+  if (m === 'update' && from.tab) { chrome.storage.local.set({ tab: from.tab.id }); chrome.tabs.create({ url: 'update.html', index: from.tab.index + 1, windowId: from.tab.windowId, active: true }).catch(() => chrome.windows.create({ url: 'update.html' })).then(() => send('open'), () => send(null)); return true; } // a normal tab, a small window could end up hidden behind Chrome
 });
