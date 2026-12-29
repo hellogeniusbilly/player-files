@@ -1,11 +1,11 @@
 {
-  "version": "1.94.0",
+  "version": "1.94.1",
   "shell": 2,
   "files": {
     "bg.js": "e4c80bb6fc34a981514a84b139fd4ac6b1fc9797ff1a8e7f291e7cee2ccfdc9d",
     "link.js": "77f603a17b27962d56c2354b313acb4879f948613644f0a446c61b798d3278bc",
-    "manifest.json": "52c37e272ff085fac20393be9f715529dc3fc122e360c285e204dfa5ae3ca4dd",
-    "player.js": "2f2ff316612694f706ddfbc9f924adea9e34480868089d69e40c7bb394333e3c",
+    "manifest.json": "e3f6e6711155bfb61f28c1031d878692f91c1a406396c647319885f1e3d4adb6",
+    "player.js": "4b7d4bcc612176f57a223e940e079cd735b5c1c950f10980ed8624ec92d2746d",
     "source.js": "20eec6f0af8605276d236695bec74a63ee417e6da1818240e37c817f4f508eed",
     "update.html": "a3dfdc36b5faf1f38ed7663a03d4c1135720c9beeaa88af69f96a5fd3ce355e6",
     "update.js": "df020e8b25df6f327faf82bbe84b6209a1083672d56851b6ae10cef410628877"
