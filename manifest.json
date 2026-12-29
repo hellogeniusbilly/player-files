@@ -1,10 +1,12 @@
 {
   "manifest_version": 3,
   "name": "DJ Claudius for SoundCloud",
-  "version": "1.93.0",
+  "version": "1.94.0",
   "description": "Big cover player with a queue, a talking DJ, lyrics and volume, for SoundCloud.",
   "permissions": [
-    "storage"
+    "storage",
+    "scripting",
+    "userScripts"
   ],
   "background": {
     "service_worker": "bg.js"
@@ -18,16 +20,10 @@
         "link.js"
       ],
       "run_at": "document_start"
-    },
-    {
-      "matches": [
-        "https://soundcloud.com/*"
-      ],
-      "js": [
-        "player.js"
-      ],
-      "run_at": "document_idle",
-      "world": "MAIN"
     }
-  ]
+  ],
+  "host_permissions": [
+    "https://soundcloud.com/*"
+  ],
+  "minimum_chrome_version": "120"
 }
