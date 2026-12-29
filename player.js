@@ -956,7 +956,7 @@ o = vec4(clamp(col, 0., 1.), 1.); }`; const pr = gl.createProgram(); for (const 
     // finished in another tab: let go here too
     let otherTab = false; addEventListener('storage', e => { if (e.key == 'djc_tut') otherTab = e.newValue == '"done"'; });
     // a fresh install starts the tutorial, even when this Chrome had an older copy before
-    addEventListener('message', e => { if (e.source !== window || !e.data || e.data.djc !== 'tell' || !e.data.born || store.get('born', '') == e.data.born) return; store.set('born', e.data.born); if (isNew || tut) return; store.set('tut', 0); tutRun(0); }); postMessage({ djc: 'ask', what: 'check' }, location.origin);
+    addEventListener('message', e => { if (e.source !== window || !e.data || e.data.djc !== 'tell' || !e.data.born || store.get('born', '') == e.data.born) return; store.set('born', e.data.born); if (isNew || tut || store.get('tut', null) === 'done') return; store.set('tut', 0); tutRun(0); }); postMessage({ djc: 'ask', what: 'check' }, location.origin);
     setTimeout(() => { const s = store.get('tut', null); if (tut) return; if (isNew) { store.set('tut', 0); tutRun(0); } else if (typeof s == 'number') tutRun(s); else if (s === null) store.set('tut', 'done'); }, 150);
 
     // songs he adds himself go to the top of the queue, in the order he added them
