@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "DJ Claudius for SoundCloud",
-  "version": "1.99.26",
+  "version": "1.99.27",
   "description": "Big cover player with a queue, a talking DJ, lyrics and volume, for SoundCloud.",
   "permissions": [
     "storage",
