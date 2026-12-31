@@ -1,11 +1,11 @@
 {
-  "version": "1.99.31",
+  "version": "1.99.32",
   "shell": 2,
   "files": {
     "bg.js": "b658abf0e964f75400820171086ce67c3b2bb333863f96919e6a014ddb87cc7b",
     "link.js": "77f603a17b27962d56c2354b313acb4879f948613644f0a446c61b798d3278bc",
-    "manifest.json": "e910ecdd7268e9f3ff253648968a0a7dbccb908c2fb931d25450fac0fb90a376",
-    "player.js": "2c3dd22ef40d9e7414ecceed77b5b0c35cb56fcf4ebda752a23956955ab4f57d",
+    "manifest.json": "8c77341be7a4b0d7a90ec189f9ba4074e8ebe183b7f08db70ec92170ed458449",
+    "player.js": "942fa6057527021128683845c8741a2e5b86f9249af8078f843fee169051b652",
     "source.js": "20eec6f0af8605276d236695bec74a63ee417e6da1818240e37c817f4f508eed",
     "update.html": "a3dfdc36b5faf1f38ed7663a03d4c1135720c9beeaa88af69f96a5fd3ce355e6",
     "update.js": "df020e8b25df6f327faf82bbe84b6209a1083672d56851b6ae10cef410628877"
